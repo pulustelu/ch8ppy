@@ -8,5 +8,5 @@ edition = "2018"
 
 [dependencies]
 crossterm = "^0.27"
-rand = "^0.8"
+rand = "^0.9"
 argh = "^0.1"
